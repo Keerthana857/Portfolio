@@ -1,11 +1,16 @@
-
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-html, body, #root {
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body,
+#root {
   min-height: 100%;
   width: 100%;
 }
@@ -13,8 +18,16 @@ html, body, #root {
 body {
   min-width: 320px;
   min-height: 100vh;
+  background-color: #121210;
+  color: #f5efe6;
+  font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
-button {
+button,
+select,
+input,
+textarea {
   font-family: inherit;
 }
